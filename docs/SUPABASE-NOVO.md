@@ -14,6 +14,12 @@ VITE_SUPABASE_URL=https://SEU-PROJETO.supabase.co
 VITE_SUPABASE_PUBLISHABLE_KEY=SUA_ANON_PUBLIC_KEY
 ```
 
+## Projeto criado nesta copia
+
+- Project ref: `xlcurhbxexyunpkcswwo`
+- Project URL: `https://xlcurhbxexyunpkcswwo.supabase.co`
+- Plano observado no painel: Free/Livre
+
 ## Por que as chaves entram no build?
 
 GitHub Pages e um host estatico. Nao existe backend lendo `.env` em runtime. O Vite substitui `VITE_*` quando gera os arquivos finais.
