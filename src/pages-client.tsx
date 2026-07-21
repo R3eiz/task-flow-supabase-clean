@@ -11,7 +11,9 @@ if (!rootElement) {
   throw new Error("Root element not found");
 }
 
-const router = getRouter("/task-flow");
+// GitHub Pages hosts this clean copy under /task-flow-supabase-clean.
+// The router basepath must match vite.pages.config.ts, otherwise redirects point to the old copy.
+const router = getRouter("/task-flow-supabase-clean");
 
 createRoot(rootElement).render(
   <StrictMode>
